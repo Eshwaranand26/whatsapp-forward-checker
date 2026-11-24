@@ -95,6 +95,7 @@ streamlit run app.py    # web app on localhost:8501
 
 ## Next
 
+- A WhatsApp bot, so people can forward a message straight to it instead of opening the app. Plan in [docs/PRD_whatsapp_bot.md](docs/PRD_whatsapp_bot.md)
 - Read screenshots of forwards (most WhatsApp fakes are images)
 - Deploy on Hugging Face Spaces
 - Clean up publisher names coming from Google ("BOOM Fact Check" vs "BOOM")
