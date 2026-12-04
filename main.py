@@ -7,7 +7,6 @@ import re
 import sqlite3
 import unicodedata
 import requests
-import pandas as pd
 from dotenv import load_dotenv
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
@@ -199,9 +198,17 @@ def save_to_database(fact_check):
     if vectorstore.get(ids = [fact_check["url"]])["ids"]:
         return
 
-    #sqlite:same as notebook 01 but "append" adds a row instead of replacing the table
+    #sqlite:the unique index on url makes "insert or ignore" skip a url that is already saved,
+    #so running the write-back twice (e.g. after a crash before the chroma step) never adds a duplicate row
     conn = sqlite3.connect(DB_PATH)
-    pd.DataFrame([fact_check]).to_sql("factchecks", conn, if_exists = "append", index = False)
+    with conn:
+        conn.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_factchecks_url ON factchecks(url)")
+        conn.execute(
+            "INSERT OR IGNORE INTO factchecks (claim, verdict, rating_raw, publisher, url, date, lang) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (fact_check["claim"], fact_check["verdict"], fact_check["rating_raw"], fact_check["publisher"],
+             fact_check["url"], fact_check["date"], fact_check["lang"])
+        )
     conn.close()
 
     #chroma:add_documents adds to the existing database
