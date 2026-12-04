@@ -34,7 +34,8 @@ def get_vectorstore():
 
 @st.cache_resource(show_spinner = False)
 def get_llm():
-    return ChatGroq(model = "openai/gpt-oss-120b")
+    #temperature 0:the same forward gets the same same_claim answer every time
+    return ChatGroq(model = "openai/gpt-oss-120b", temperature = 0)
 
 
 vectorstore = get_vectorstore()
@@ -123,7 +124,7 @@ rewrite_chain = rewrite_prompt | llm | StrOutputParser()
 # -------------------- Rating groups(same as notebook 01) --------------------
 SATIRE_WORDS = ["satire", "व्यंग्य"]
 MISLEADING_WORDS = ["misleading", "missing context", "lacks context", "needs context", "miscaptioned", "partly false", "half true", "mixture", "partly true", "out of context", "भ्रामक", "বিভ্ৰান্তিকৰ"]
-FALSE_WORDS = ["false", "fake", "altered", "fabricated", "edited", "untrue", "असत्य", "फ़ेक", "गलत", "झूठ", "মিছা", "ভুৱা"]
+FALSE_WORDS = ["false", "falsely", "fake", "altered", "fabricated", "edited", "untrue", "not true", "incorrect", "असत्य", "फ़ेक", "गलत", "झूठ", "মিছা", "ভুৱা"]
 TRUE_WORDS = ["true", "correct", "real news", "सच", "सही"]
 
 
@@ -137,19 +138,39 @@ FALSE_WORDS = [clean_text(w) for w in FALSE_WORDS]
 TRUE_WORDS = [clean_text(w) for w in TRUE_WORDS]
 
 
-def map_verdict(rating):
-    r = clean_text(rating)
-    if any(w in r for w in SATIRE_WORDS):
+#match whole words only:"सच" must not match inside "सच्चाई"(the truth of),"correct" not inside "incorrect".
+#the hindi/assamese letter ranges are added because python treats some of their vowel signs as non-letters
+LETTER = r"\w\u0900-\u097F\u0980-\u09FF"
+
+
+def has_word(words, r):
+    return any(re.search(rf"(?<![{LETTER}]){re.escape(w)}(?![{LETTER}])", r) for w in words)
+
+
+def rating_group(r):
+    #order matters:"mostly false" before misleading,misleading before false("partly false"),true last("untrue")
+    if has_word(SATIRE_WORDS, r):
         return "SATIRE"
-    if "mostly false" in r:
+    if has_word(["mostly false"], r):
         return "FALSE"
-    if any(w in r for w in MISLEADING_WORDS):
+    if has_word(MISLEADING_WORDS, r):
         return "MISLEADING"
-    if any(w in r for w in FALSE_WORDS):
+    if has_word(FALSE_WORDS, r):
         return "FALSE"
-    if any(w in r for w in TRUE_WORDS):
+    if has_word(TRUE_WORDS, r):
         return "TRUE"
     return "OTHER"
+
+
+def map_verdict(rating):
+    r = clean_text(rating)
+    #publishers often write "False. ...the claim is misleading...":the label before the first . : - | is the
+    #real rating,so check it first and only read the whole text when the label alone gives no group
+    label = re.split(r"[.:|\u0964\-\u2013]", r, maxsplit = 1)[0]
+    group = rating_group(label)
+    if group != "OTHER":
+        return group
+    return rating_group(r)
 
 
 def detect_lang(text):
