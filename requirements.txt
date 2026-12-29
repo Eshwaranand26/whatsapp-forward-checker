@@ -1,23 +1,26 @@
 #what the live app needs(streamlit community cloud installs this file)
 #the notebooks need more:pip install -r requirements-notebooks.txt
-pandas
-requests
-python-dotenv
-pydantic
+#versions pinned to the ones the 30-forward test passed on.unpinned,the server got a transformers/tokenizers pair that don't work together
+pandas==3.1.1
+requests==2.34.2
+python-dotenv==1.2.4
+pydantic==2.14.3
 
 #genai
-langchain
-langchain-core
-langchain-community
-langchain-groq
-langchain_huggingface
-sentence-transformers
+langchain==1.4.9
+langchain-core==1.9.7
+langchain-community==0.4.2
+langchain-groq==1.1.3
+langchain_huggingface==1.2.3
+sentence-transformers==6.2.0
+transformers==5.22.2
+tokenizers==0.23.3
 #cpu-only torch(the normal linux torch also installs ~3gb of gpu libraries the free server doesn't need)
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
-langchain-chroma
-chromadb
-huggingface_hub
+torch==2.15.0
+langchain-chroma==1.1.0
+chromadb==1.5.9
+huggingface_hub==1.33.0
 
 #app
-streamlit
+streamlit==1.67.0
