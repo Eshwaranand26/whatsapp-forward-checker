@@ -26,3 +26,6 @@ chroma_db/
 #personal notes
 STYLE.md
 PLAN.md
+
+#usage log written by the app(pushed to the private hugging face dataset)
+logs/

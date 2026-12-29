@@ -1,13 +1,9 @@
-#data
+#what the live app needs(streamlit community cloud installs this file)
+#the notebooks need more:pip install -r requirements-notebooks.txt
 pandas
-numpy
-matplotlib
-seaborn
 requests
 python-dotenv
-
-#notebooks
-ipykernel
+pydantic
 
 #genai
 langchain
@@ -16,9 +12,12 @@ langchain-community
 langchain-groq
 langchain_huggingface
 sentence-transformers
+#cpu-only torch(the normal linux torch also installs ~3gb of gpu libraries the free server doesn't need)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 langchain-chroma
 chromadb
+huggingface_hub
 
 #app
 streamlit
-

@@ -1,0 +1,6 @@
+#for the notebooks(data cleaning,embedding comparison,threshold,usage numbers)
+-r requirements.txt
+numpy
+matplotlib
+seaborn
+ipykernel

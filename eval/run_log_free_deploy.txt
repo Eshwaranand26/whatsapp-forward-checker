@@ -1,0 +1,233 @@
+W1228 14:12:02.919000 40512 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 5361.55it/s]
+Forward checker ready
+press 0 to exit 
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Government is providing free laptops to all the students
+ By         : FACTLY, 2020-09-24
+ Read more  : https://factly.in/beware-of-bogus-websites-offering-free-laptops-smartphones-and-scholarships-in-the-name-of-government/
+ Why        : FACTLY rated the claim as FALSE.
+ Reply (hi) : FACTLY ने इस दावे को FALSE बताया है। इसलिए यह जानकारी सही नहीं है।
+ Reply (en) : FACTLY rated this claim as FALSE, so it’s not true.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Reserve Bank of India (RBI) has implemented a new rule mandating that all banks in India will be closed every Saturday and Sunday
+ By         : FACTLY, 2025-09-16
+ Read more  : https://factly.in/rbi-has-not-implemented-a-new-rule-mandating-a-holiday-for-banks-every-saturday/
+ Why        : FACTLY rated the claim as FALSE.
+ Reply (hi) : FACTLY ने इस दावे को FALSE बताया है। इसलिए यह जानकारी सही नहीं है।
+ Reply (en) : FACTLY rated this claim as FALSE, so the information is not correct.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Petrol bunks in several states will remain closed every Sunday following PM Modi’s appeal to save fuel.
+ By         : FACTLY, 2026-05-15
+ Read more  : https://factly.in/viral-post-claiming-petrol-bunks-will-shut-on-sundays-is-fake/
+ Why        : FACTLY rated the claim FALSE.
+ Reply (hi) : FACTLY ने इस दावे को FALSE (झूठा) बताया है। इसलिए यह जानकारी सही नहीं है।
+ Reply (en) : FACTLY rated this claim FALSE, so the information is not correct.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Lemon, holy basil, and coconut water can cure kidney stones in one day
+ By         : THIP Media, 2025-05-07
+ Read more  : https://www.thip.media/health-news-fact-check/fact-check-can-lemon-holy-basil-and-coconut-water-cure-kidney-stones-in-one-day/113735/
+ Why        : THIP Media rated the claim as FALSE.
+ Reply (hi) : THIP Media ने इस दावे को FALSE बताया है। इसलिए इस जानकारी पर भरोसा न करें।
+ Reply (en) : THIP Media rated this claim as FALSE, so it’s not true.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : a patent show that 5G towers are brainwashing people
+ By         : THIP Media, 2023-10-26
+ Read more  : https://www.thip.media/health-news-fact-check/fact-check-does-a-patent-show-that-5g-towers-are-brainwashing-people/54469/
+ Why        : THIP Media rated the claim as FALSE.
+ Reply (hi) : THIP Media ने इस दावे को FALSE बताया है। इसलिए इसे साझा न करें।
+ Reply (en) : THIP Media rated this claim as FALSE, so it’s not true.
+
+You : 
+ AI: MISLEADING (found in our database)
+ Fact check : Storing onions and potatoes together causes the potatoes to produce poisonous chemicals like solanine and chaconine, which can be fatal when consumed, especially for children.
+ By         : FACTLY, 2025-07-11
+ Read more  : https://factly.in/does-storing-onions-and-potatoes-together-make-the-potatoes-harmful-for-consumption/
+ Why        : FactCheck publisher FACTLY rated the claim as MISLEADING.
+ Reply (hi) : FACTLY ने इस जानकारी को "MISLEADING" रेट किया है। इसलिए इसे सच नहीं मानना चाहिए।
+ Reply (en) : FACTLY rated the claim as MISLEADING. It should not be considered true.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : The Reserve Bank of India (RBI) has launched new ₹500 plastic currency notes that do not feature Mahatma Gandhi’s photograph.
+ By         : FACTLY, 2026-06-08
+ Read more  : https://factly.in/the-rbi-has-not-launched-any-new-%e2%82%b9500-plastic-currency-notes-without-mahatma-gandhis-photograph-this-viral-image-is-ai-generated/
+ Why        : FACTLY rated the claim as FALSE.
+ Reply (hi) : FACTLY ने इस जानकारी को FALSE बताया है। इसलिए यह खबर सही नहीं है।
+ Reply (en) : FACTLY rated this claim as FALSE, so the news is not true.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Pending traffic challan payment websites shared via SMS and WhatsApp are official portals for paying traffic fines.
+ By         : FACTLY, 2026-01-12
+ Read more  : https://factly.in/pending-traffic-challan-links-sent-via-sms-and-whatsapp-are-fake-and-fraudulent/
+ Why        : FACTLY rated the claim as FALSE.
+ Reply (hi) : FACTLY ने इस दावे को FALSE बताया है। इसलिए इस लिंक से भुगतान न करें।
+ Reply (en) : FACTLY rated this claim as FALSE. So don’t pay through that link.
+
+You : 
+ AI: MISLEADING (found in our database)
+ Fact check : The viral video shows heavy rush at Hyderabad airport due to IndiGo flight cancellations.
+ By         : FACTLY, 2025-12-09
+ Read more  : https://factly.in/this-video-from-kempegowda-international-airport-bengaluru-during-the-indigo-flight-cancellations-in-december-2025-is-shared-as-visuals-from-hyderabad-airport/
+ Why        : FACTLY rated the claim as MISLEADING.
+ Reply (hi) : FACTLY ने इस दावे को "MISLEADING" बताया है। इसलिए यह वीडियो भरोसेमंद नहीं है।
+ Reply (en) : FACTLY rated this claim as MISLEADING, so the video isn’t reliable.
+
+You : 
+ AI: MISLEADING (found in our database)
+ Fact check : Maruti Suzuki Wagon R cars are the most unsafe cars in the world
+ By         : Fact Crescendo, 2025-11-01
+ Read more  : https://english.factcrescendo.com/2025/11/01/is-wagon-r-the-most-unsafe-car-type-in-the-world/
+ Why        : Fact Crescendo rated the claim as MISLEADING.
+ Reply (hi) : Fact Crescendo ने इस दावे को MISLEADING बताया है। इसलिए सावधान रहें और भरोसेमंद जानकारी देखें।
+ Reply (en) : Fact Crescendo rated this claim as MISLEADING, so be cautious and check reliable sources.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : इंडियन ऑइल ने गाड़ी का फ्यूल टैंक फुल ना कराने की दी चेतावनी
+ By         : The Quint, 2023-04-20
+ Read more  : https://www.thequint.com/hindi/webqoof/indian-oil-warning-full-fuel-petrol-tank-summer-heatwave-can-explode-vehicle-fact-check
+ Why        : The Quint rated the claim as FALSE.
+ Reply (hi) : The Quint ने इस चेतावनी को FALSE (झूठा) बताया है। इसलिए इसे भरोसा नहीं करना चाहिए।
+ Reply (en) : The Quint has rated this claim as FALSE, so it’s not true.
+
+You : 
+ AI: TRUE (found in our database)
+ Fact check : Singer Lata Mangeshkar has passed away
+ By         : FACTLY, 2022-01-24
+ Read more  : https://factly.in/no-singer-lata-mangeshkar-has-not-passed-away-she-is-alive-as-on-24-january-2022/
+ Why        : FACTLY rated the claim as TRUE.
+ Reply (hi) : FACTLY ने इस खबर को सत्य (TRUE) बताया है।
+कृपया इस जानकारी को साझा करें।
+ Reply (en) : FACTLY has rated this claim as TRUE.
+Feel free to share this information.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Eating Kulthi lentils can cure gallstones in 15 days
+ By         : THIP Media, 2024-10-03
+ Read more  : https://www.thip.media/health-news-fact-check/fact-check-can-eating-kulthi-lentils-cure-gallstones-in-15-days/84860/
+ Why        : THIP Media rated the claim FALSE.
+ Reply (hi) : THIP Media ने इस दावे को गलत (FALSE) बताया है। इसलिए यह जानकारी भरोसेमंद नहीं है।
+ Reply (en) : THIP Media has rated this claim FALSE. So it’s not reliable.
+
+You : 
+ AI: MISLEADING (found in our database)
+ Fact check : The viral video shows Indian soldiers on duty in the Siachen region.
+ By         : FACTLY, 2025-12-31
+ Read more  : https://factly.in/a-video-of-mountaineers-climbing-pico-de-orizaba-in-mexico-is-being-shared-as-visuals-of-indian-soldiers-deployed-at-the-siachen-glacier/
+ Why        : FACTLY rated the claim as MISLEADING.
+ Reply (hi) : FACTLY ने इस वीडियो को भ्रामक (MISLEADING) बताया है। कृपया इसे शेयर न करें।
+ Reply (en) : FACTLY rated this video as MISLEADING. Please don’t share it.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Russian Foreign Minister said India is only an oil trading partner, they holds no right to advise Russia.
+ By         : Alt News, 2026-11-06
+ Read more  : https://www.altnews.in/russian-foreign-minister-sergey-lavrov-dismissed-indias-diplomatic-standing-no-viral-video-is-a-deepfake/
+ Why        : Alt News rated the claim as FALSE.
+ Reply (hi) : Alt News ने इस दावे को FALSE बताया है। इसलिए यह जानकारी भरोसेमंद नहीं है।
+ Reply (en) : Alt News rated this claim as FALSE, so it’s not true.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : The image shows Sonia Gandhi sitting across a table from Jeffrey Epstein.
+ By         : The Quint, 2026-10-25
+ Read more  : https://www.thequint.com/news/webqoof/image-of-sonia-gandhi-meeting-jeffrey-epstein-is-ai-altered-fact-check
+ Why        : The Quint rated the claim FALSE.
+ Reply (hi) : The Quint ने इस तस्वीर को झूठा बताया है। इसलिए यह दावा गलत है।
+ Reply (en) : The Quint rated this claim as FALSE, so the picture is not real.
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : The video shows Defense Minister Rajnath Singh downplaying the reported tensions along the India-China border, questioning concerns raised by Indian Army personnel and accusing some soldiers of rebelling against the BJP government.
+ By         : Telugu Post, 
+ Read more  : https://www.telugupost.com/ai-factcheck/rajnath-singh-china-border-video-fact-check-1624920
+ Why        : Telugu Post rated the claim as FALSE.
+ Reply (hi) : Telugu Post ने इस दावे को FALSE (झूठा) बताया है। इसलिए इसे भरोसेमंद नहीं माना जाना चाहिए।
+ Reply (en) : Telugu Post rated this claim as FALSE, so it’s not reliable.
+
+You :  (not in our database,searching google for: Netanyahu, Tel Aviv, Israeli election, attacked)
+
+ AI: FALSE (found in Google Fact Check API)
+ Fact check : Video shows Netanyahu being attacked in Tel Aviv amid Israel elections.
+ By         : NewsMeter, 2026-10-31
+ Read more  : https://newsmeter.in/fact-check/israel-election-netanyahu-attacked-in-tel-aviv-no-video-is-from-armenian-parliament-778449
+ Why        : NewsMeter rated the claim FALSE.
+ Reply (hi) : NewsMeter ने इस क्लेम को फ़ॉल्स (झूठ) बताया है। इसलिए यह वीडियो असत्य है।
+ Reply (en) : NewsMeter rated this claim FALSE, so the video is not true.
+
+ (saved to our database,next time this is found instantly)
+
+You :  (not in our database,searching google for: Amit Shah, BJP, India, vote, citizen)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: India, first, bullet train, video, watch)
+
+ AI: FALSE (found in Google Fact Check API)
+ Fact check : This video shows India's first bullet train.
+ By         : The Quint, 2026-11-08
+ Read more  : https://www.thequint.com/news/webqoof/video-from-taiwan-shared-as-one-of-india-bullet-train-fact-check
+ Why        : The Quint rated the claim FALSE.
+ Reply (hi) : The Quint ने इस वीडियो को झूठा (FALSE) बताया है। कृपया इसे साझा न करें।
+ Reply (en) : The Quint has rated this video as FALSE. Please do not share it.
+
+ (saved to our database,next time this is found instantly)
+
+You :  (not in our database,searching google for: Delhi, metro, mobile phone, 500, fine)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: RBI, 200, note, banned)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: IRCTC, Diwali, train, free, food, offer)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: coconut water, height, 5 cm, month, increase)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: Mumbai, November 15, 24 hours, water supply, stopped)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: Pune, auto, 5, rupee, reduced)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: gas cylinder, stove, free, next month, receive)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You :  (not in our database,searching google for: government, schools, Saturday, order, closed)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You : 
+ AI: FALSE (found in our database)
+ Fact check : Government is providing free laptops to all the students
+ By         : FACTLY, 2020-09-24
+ Read more  : https://factly.in/beware-of-bogus-websites-offering-free-laptops-smartphones-and-scholarships-in-the-name-of-government/
+ Why        : FACTLY rated the claim as FALSE.
+ Reply (hi) : FACTLY ने इस दावे को FALSE बताया है। इसलिए यह खबर सही नहीं है।
+ Reply (en) : FACTLY rated this claim as FALSE, so the news is not true.
+
+You :  (not in our database,searching google for: Mumbai, 15 November, 24 hours, water supply, suspended)
+
+ AI: UNVERIFIED - no fact check found for this forward yet
+
+You : 

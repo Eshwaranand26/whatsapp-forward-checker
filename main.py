@@ -29,7 +29,12 @@ vectorstore = Chroma(
 )
 
 #temperature 0:the same forward gets the same same_claim answer every time
-llm = ChatGroq(model = "openai/gpt-oss-120b", temperature = 0)
+#groq's free plan allows only 100 requests a day per model,so qwen and then gpt-oss-20b take over(~300 a day)
+#reasoning_format hidden:qwen otherwise writes its thinking before the json and the parser fails
+groq_llm = ChatGroq(model = "openai/gpt-oss-120b", temperature = 0, max_retries = 1)
+qwen_llm = ChatGroq(model = "qwen/qwen3.8-27b", temperature = 0, max_retries = 1, reasoning_format = "hidden")
+small_llm = ChatGroq(model = "openai/gpt-oss-20b", temperature = 0, max_retries = 1)
+llm = groq_llm.with_fallbacks([qwen_llm, small_llm])
 
 #below this similarity no fact check is close enough(chosen in notebooks/03_search_threshold.ipynb)
 THRESHOLD = 0.55
@@ -182,7 +187,7 @@ def check_with_llm(forward, fact_check):
     })
     try:
         response = llm.invoke(final_prompt)
-        return parser.parse(response.content)
+        return parser.parse(response.text)
     except Exception:
         return None
 
