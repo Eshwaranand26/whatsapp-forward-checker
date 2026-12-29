@@ -1,5 +1,7 @@
 # WhatsApp Forward Checker
 
+**Try it:** https://forward-checker.streamlit.app (free server, so the first load after a quiet day takes a minute)
+
 Every family WhatsApp group has that one forward: "RBI ne bola ab bank har Saturday band", "garam pani se corona khatam", and so on. Most of them have already been fact-checked by BOOM, FACTLY, Vishvas News and others. People just don't go and look.
 
 So I built this. You paste a forward (Hindi, English or Hinglish) and it:

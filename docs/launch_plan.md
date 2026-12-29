@@ -7,7 +7,7 @@ Budget: ₹0. Every channel below is free, and they're all places where I'm a re
 ## Before launch (by 3 Jan)
 
 - [x] Re-run the 30-forward test with the new backup models. Launch only if wrong-source answers = 0 (28 Dec: 28 / 30, 0 wrong-source)
-- [ ] Deploy on Streamlit Community Cloud, check it on my phone and on a slow connection
+- [ ] Deploy on Streamlit Community Cloud, check it on my phone and on a slow connection (29 Dec: live at forward-checker.streamlit.app and checked on desktop. Phone and slow connection still to check)
 - [ ] 8 user interviews (`docs/user_interviews.md`). Change the reply text or layout if 3+ people stumble on the same thing
 - [ ] First weekly read of logged answers works (`notebooks/05_usage_numbers.ipynb`)
 
